@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXO SHOP — Direto ao ponto. Catálogo minimalista com curadoria de produtos adultos (+18) e itens variados.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>NEXO SHOP · Direto ao ponto.</title>
+  <link rel="icon" href="assets/img/logo-nexo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-catalog">
+  <!-- Barra superior discreta -->
+  <div class="top-announcement" role="note">
+    <span>CATÁLOGO +18 · ATENDIMENTO DIRETO VIA WHATSAPP</span>
+  </div>
+
+  <!-- Cabeçalho / Banner principal -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <!--
+        SLOT PARA LOGO EM IMAGEM:
+        Substitua o arquivo assets/img/logo-nexo.svg pela sua logo oficial
+        (ou altere o atributo src abaixo para assets/img/sua-logo.png).
+      -->
+      <a href="loja.html" class="brand-logo-slot" aria-label="NEXO SHOP — Início">
+        <img
+          src="assets/img/logo-nexo.svg"
+          alt="Logo NEXO SHOP"
+          class="brand-logo-img"
+          width="180"
+          height="48"
+        >
+      </a>
+
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="#catalogo" class="nav-link">Catálogo</a>
+        <a href="#quem-somos" class="nav-link">Quem somos</a>
+        <a href="index.html" class="nav-link nav-link-muted">Aviso +18</a>
+      </nav>
+    </div>
+
+    <!-- Banner Hero minimalista -->
+    <section class="hero-banner" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">NEXO SHOP · +18</p>
+        <h1 id="hero-title" class="hero-title">NEXO SHOP</h1>
+        <p class="hero-tagline">Direto ao ponto.</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <!-- Seção Catálogo -->
+    <section id="catalogo" class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div>
+            <h2 id="catalog-heading" class="section-title">Catálogo</h2>
+            <p class="section-subtitle" id="catalog-count" aria-live="polite">Carregando itens...</p>
+          </div>
+
+          <!-- Filtros de categoria gerados via app.js -->
+          <div id="category-filters" class="category-filters" role="group" aria-label="Filtrar por categoria"></div>
+        </div>
+
+        <!-- Aviso caso o número de WhatsApp ainda não tenha sido preenchido em produtos.js -->
+        <div id="whatsapp-config-notice" class="config-notice" role="status" hidden>
+          <strong>Configuração pendente:</strong> defina o número oficial de WhatsApp da NEXO em <code>assets/js/produtos.js</code> para ativar o envio automático dos pedidos.
+        </div>
+
+        <!-- Grade de produtos renderizada dinamicamente via app.js -->
+        <div id="product-grid" class="product-grid" aria-live="polite"></div>
+
+        <!-- Estado vazio para filtros -->
+        <div id="empty-state" class="empty-state" hidden>
+          <p>Nenhum produto encontrado nesta categoria no momento.</p>
+          <button type="button" id="reset-filter-btn" class="btn btn-secondary">Ver todos os produtos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Quem Somos (Rascunho para revisão do dono) -->
+    <section id="quem-somos" class="about-section" aria-labelledby="about-heading">
+      <div class="container about-inner">
+        <div class="about-label-row">
+          <h2 id="about-heading" class="section-title">Quem somos</h2>
+          <span class="draft-tag">Rascunho para revisão</span>
+        </div>
+        <!--
+          RASCUNHO INICIAL: Edite este texto com a história, proposta e diferenciais reais da NEXO.
+        -->
+        <p class="about-text">
+          A <strong>NEXO SHOP</strong> nasceu com uma proposta simples: curadoria objetiva, estética limpa e atendimento direto, sem rodeios. Reunimos produtos adultos (+18) e itens variados selecionados para quem busca praticidade, discrição e transparência do primeiro contato até a entrega.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>NEXO SHOP</strong>
+        <span>Direto ao ponto. · Conteúdo exclusivo +18</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" class="footer-link">Voltar ao Aviso +18</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal / Resumo simples do produto -->
+  <div id="product-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" id="modal-close-btn" class="modal-close" aria-label="Fechar resumo do produto">&times;</button>
+      <div class="modal-body">
+        <div class="modal-media">
+          <img id="modal-img" src="assets/img/placeholder-produto.svg" alt="" class="modal-img">
+          <span id="modal-soldout-badge" class="badge-soldout" hidden>Esgotado</span>
+        </div>
+        <div class="modal-info">
+          <p id="modal-category" class="modal-category"></p>
+          <h3 id="modal-title" class="modal-title"></h3>
+          <p id="modal-price" class="modal-price"></p>
+          <p id="modal-description" class="modal-description"></p>
+          <div class="modal-actions">
+            <a
+              id="modal-whatsapp-btn"
+              href="#"
+              class="btn btn-primary btn-block"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Pedir pelo WhatsApp
+            </a>
+            <button type="button" id="modal-soldout-btn" class="btn btn-disabled btn-block" disabled hidden>
+              Produto Esgotado
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botão flutuante Voltar ao Topo -->
+  <button
+    type="button"
+    id="back-to-top-btn"
+    class="back-to-top"
+    aria-label="Voltar ao topo da página"
+    hidden
+  >
+    ↑ Topo
+  </button>
+
+  <script src="assets/js/produtos.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

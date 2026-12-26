@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-label="Espaço reservado para imagem de produto NEXO">
+  <rect width="600" height="750" fill="#F5F5F5"/>
+  <rect x="24" y="24" width="552" height="702" fill="none" stroke="#E0E0E0" stroke-width="1.5"/>
+  <line x1="24" y1="24" x2="576" y2="726" stroke="#EAEAEA" stroke-width="1"/>
+  <line x1="576" y1="24" x2="24" y2="726" stroke="#EAEAEA" stroke-width="1"/>
+  <rect x="190" y="335" width="220" height="80" fill="#F5F5F5"/>
+  <text x="300" y="370" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="6" fill="#111111">NEXO</text>
+  <text x="300" y="396" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" letter-spacing="2" fill="#737373">IMAGEM DO PRODUTO</text>
+</svg>

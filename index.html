@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXO · Aviso +18. Acesso exclusivo para maiores de 18 anos ao catálogo com produtos adultos / sex shop e outros itens variados.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>NEXO · Aviso +18</title>
+  <link rel="icon" href="assets/img/logo-nexo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-gate">
+  <main class="gate-wrapper" id="gate-main">
+    <section class="gate-card" aria-labelledby="gate-title">
+      <div class="gate-badge" aria-label="Conteúdo para maiores de 18 anos">+18</div>
+
+      <p class="gate-kicker">NEXO · Acesso Restrito</p>
+      <h1 id="gate-title" class="gate-title">NEXO · Aviso +18</h1>
+
+      <p class="gate-description">
+        A seguir você acessa nosso catálogo com <strong>produtos adultos / sex shop</strong> e outros itens variados. Conteúdo exclusivo para maiores de 18 anos.
+      </p>
+
+      <!--
+        NOTA DE SEGURANÇA E CONFORMIDADE:
+        Esta verificação de maioridade ocorre exclusivamente no navegador (client-side)
+        via sessionStorage. Ela funciona como barreira de entrada informativa, mas NÃO
+        substitui verificação legal de idade no servidor (server-side) nem controles
+        regulatórios aplicáveis.
+      -->
+      <form id="age-gate-form" class="gate-form" novalidate>
+        <label class="gate-checkbox-label" for="age-confirm-checkbox">
+          <input
+            type="checkbox"
+            id="age-confirm-checkbox"
+            name="ageConfirm"
+            class="gate-checkbox"
+            required
+          >
+          <span class="gate-checkbox-text">
+            Confirmo que tenho <strong>18 anos ou mais</strong> e concordo em visualizar produtos adultos / sex shop.
+          </span>
+        </label>
+
+        <p id="age-gate-error" class="gate-error" role="alert" aria-live="polite" hidden>
+          Você precisa marcar a confirmação de maioridade (+18) para continuar.
+        </p>
+
+        <div class="gate-actions">
+          <button type="submit" id="age-enter-btn" class="btn btn-primary btn-block" disabled>
+            Tenho 18 anos ou mais — Entrar
+          </button>
+          <a
+            href="https://www.instagram.com/"
+            class="btn btn-secondary btn-block"
+            rel="noopener noreferrer"
+          >
+            Sou menor de 18 anos — Sair
+          </a>
+        </div>
+      </form>
+
+      <p class="gate-footnote">
+        Aviso informativo no navegador. Ao prosseguir, você declara ser maior de idade conforme a legislação vigente.
+      </p>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var form = document.getElementById("age-gate-form");
+      var checkbox = document.getElementById("age-confirm-checkbox");
+      var enterBtn = document.getElementById("age-enter-btn");
+      var errorMsg = document.getElementById("age-gate-error");
+
+      if (!form || !checkbox || !enterBtn || !errorMsg) return;
+
+      checkbox.addEventListener("change", function () {
+        enterBtn.disabled = !checkbox.checked;
+        if (checkbox.checked) {
+          errorMsg.hidden = true;
+        }
+      });
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (!checkbox.checked) {
+          errorMsg.hidden = false;
+          checkbox.focus();
+          return;
+        }
+
+        try {
+          // Marca confirmação apenas para a sessão atual do navegador (não substitui validação server-side)
+          sessionStorage.setItem("nexo_maior_18", "confirmado");
+        } catch (e) {
+          // Segue caso o navegador bloqueie sessionStorage em modo privado restrito
+        }
+
+        window.location.href = "loja.html";
+      });
+    })();
+  </script>
+</body>
+</html>
