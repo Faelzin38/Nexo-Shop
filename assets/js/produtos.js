@@ -24,56 +24,56 @@ window.NEXO_CONFIG = {
 window.NEXO_PRODUTOS = [
   {
     id: "nexo-001",
-    nome: "Kit Essencial Discreto",
-    categoria: "Íntimos +18",
-    preco: 0,
-    imagem: "assets/img/placeholder-produto.svg",
+    nome: "Fone de ouvido com fio com caixa QKZ ak6 Jack 3.5mm fones de ouvido esportivos(Amarelo)",
+    categoria: "Acessórios",
+    preco: 33.90,
+    imagem: "assets/img/qkzak6_com_fio_amarelo.webp",
     esgotado: false,
-    descricao: "Conjunto minimalista para cuidado e bem-estar íntimo com acabamento fosco e embalagem discreta."
+    descricao: "Fone de Ouvido Intra-Auricular QKZ AK6 - Conforto e Estilo  Experimente o som claro e sem ruídos com o Fone de Ouvido Intra-Auricular QKZ AK6. Ideal para quem busca qualidade e conforto durante o uso prolongado. "
   },
   {
     id: "nexo-002",
-    nome: "Gel Deslizante Neutro 100ml",
-    categoria: "Íntimos +18",
-    preco: 0,
-    imagem: "assets/img/placeholder-produto.svg",
-    esgotado: false,
-    descricao: "Fórmula à base de água, sem fragrância e fácil de remover. Uso adulto."
+    nome: "Fone de ouvido com fio com caixa QKZ ak6 Jack 3.5mm fones de ouvido esportivos(Roxo)",
+    categoria: "Acessórios",
+    preco: 33.90,
+    imagem: "assets/img/qkzak6_com_fio_roxo.webp",
+    esgotado: true,
+    descricao: "Fone de Ouvido Intra-Auricular QKZ AK6 - Conforto e Estilo  Experimente o som claro e sem ruídos com o Fone de Ouvido Intra-Auricular QKZ AK6. Ideal para quem busca qualidade e conforto durante o uso prolongado. "
   },
   {
     id: "nexo-003",
-    nome: "Massageador Compacto Recarregável",
+    nome: "Gel Lubrificante Íntimo K-Med Cimed(Ice)",
     categoria: "Íntimos +18",
-    preco: 0,
-    imagem: "assets/img/placeholder-produto.svg",
+    preco: 32.90,
+    imagem: "assets/img/lubrificante_cimed_ice_200g.webp",
     esgotado: true,
-    descricao: "Design ergonômico silencioso com carregamento USB e múltiplos modos de intensidade."
+    descricao: "K-MED ICE – EFEITO REFRESCANTE Proporciona uma sensação geladinha durante o uso, criando um contraste com o calor corporal e estimulando diferentes sensações."
   },
   {
     id: "nexo-004",
-    nome: "Vela Aromática de Massagem",
-    categoria: "Sensorial",
-    preco: 0,
-    imagem: "assets/img/placeholder-produto.svg",
+    nome: "Gel Lubrificante Íntimo K-Med Cimed(Hot)",
+    categoria: "Íntimos +18",
+    preco: 32.90,
+    imagem: "assets/img/lubrificante_cimed_hot_200g.webp",
     esgotado: false,
-    descricao: "Cera hidratante morna com toque suave na pele e aroma amadeirado leve."
+    descricao: "K-MED HOT – EFEITO AQUECIMENTO Lubrificante com efeito de aquecimento suave, desenvolvido para proporcionar uma experiência com sensação de calor durante o uso."
   },
   {
     id: "nexo-005",
-    nome: "Necessaire Minimalista Preta",
-    categoria: "Acessórios",
-    preco: 0,
-    imagem: "assets/img/placeholder-produto.svg",
+    nome: "Gel Lubrificante Íntimo K-Med Cimed(2 em 1)",
+    categoria: "Íntimos +18",
+    preco: 32.90,
+    imagem: "assets/img/lubrificante_cimed_2em1_200g.webp",
     esgotado: false,
-    descricao: "Organizador compacto resistente à água para guardar itens pessoais com discrição."
+    descricao: "K-MED 2 EM 1 – LUBRIFICANTE E GEL DE MASSAGEM Combina lubrificação íntima com a possibilidade de uso como gel de massagem corporal. Contém vitamina E e é 100% à base de água."
   },
   {
     id: "nexo-006",
-    nome: "Óleo Corporal Relaxante",
-    categoria: "Sensorial",
-    preco: 0,
-    imagem: "assets/img/placeholder-produto.svg",
-    esgotado: true,
-    descricao: "Textura leve de rápida absorção para massagens e momentos de relaxamento."
+    nome: " Gel Lubrificante Íntimo Base De água Lubrigel 250g",
+    categoria: "Íntimos +18",
+    preco: 29.90,
+    imagem: "assets/img/lubrificante_lubrigel_250g.webp",
+    esgotado: false,
+    descricao: "O Lubrigel é um lubrificante íntimo neutro à base de água em bisnaga, perfeito para ambos os sexos. Desenvolvido para proporcionar uma experiência suave e confortável durante as relações íntimas, este lubrificante é seguro, eficaz e discreto."
   }
 ];
