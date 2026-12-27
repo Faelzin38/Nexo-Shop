@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" role="img" aria-label="Logo NEXO SHOP">
-  <rect width="240" height="64" fill="none"/>
-  <rect x="2" y="10" width="44" height="44" fill="#0A0A0A"/>
-  <text x="24" y="39" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">N</text>
-  <text x="60" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" letter-spacing="4" fill="#0A0A0A">NEXO</text>
-  <text x="60" y="50" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="3.5" fill="#737373">SHOP · +18</text>
-</svg>

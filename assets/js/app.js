@@ -36,7 +36,6 @@
   var filtersEl = document.getElementById("category-filters");
   var emptyStateEl = document.getElementById("empty-state");
   var resetFilterBtn = document.getElementById("reset-filter-btn");
-  var configNoticeEl = document.getElementById("whatsapp-config-notice");
   var backToTopBtn = document.getElementById("back-to-top-btn");
 
   // Modal
@@ -53,10 +52,6 @@
 
   var categoriaAtiva = "Todos";
   var whatsappNumeroLimpo = limparNumeroWhatsapp(config.whatsappNumero);
-
-  if (configNoticeEl) {
-    configNoticeEl.hidden = Boolean(whatsappNumeroLimpo);
-  }
 
   // --------------------------------------------------------------------------
   // 3. Utilitários Seguros (Sanitização e Formatação)

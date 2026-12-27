@@ -309,12 +309,19 @@ button {
 .brand-logo-slot {
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .brand-logo-img {
-  height: 40px;
+  height: 34px;
   width: auto;
   object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .brand-logo-img {
+    height: 44px;
+  }
 }
 
 .header-nav {

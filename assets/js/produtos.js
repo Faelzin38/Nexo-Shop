@@ -11,9 +11,8 @@
  */
 
 window.NEXO_CONFIG = {
-  // Preencha apenas com números (DDI + DDD + número). Exemplo: "5511999999999"
-  // Deixe vazio ("") enquanto não definir o número oficial.
-  whatsappNumero: "",
+  // Número oficial de WhatsApp da NEXO (DDI + DDD + número)
+  whatsappNumero: "5588996929255",
 
   // Texto exibido quando o preço ainda estiver zerado (preco: 0)
   textoPrecoZero: "Sob consulta",

@@ -16,7 +16,7 @@ nexo/
     │   ├── produtos.js          # Fonte única de produtos e configuração do WhatsApp
     │   └── app.js               # Renderização segura, filtros, modal e voltar ao topo
     └── img/
-        ├── logo-nexo.svg        # Slot da logo (substituível pela logo oficial)
+        ├── logo-nexo.png        # Logo oficial da NEXO (tema claro)
         └── placeholder-produto.svg  # Imagem padrão para itens sem foto
 ```
 
@@ -64,7 +64,7 @@ No item desejado em `assets/js/produtos.js`:
 ### 4. Trocar imagens e logo
 1. Coloque as fotos dos produtos dentro de `assets/img/` (ex.: `assets/img/produto-01.jpg`).
 2. Atualize o campo `imagem` do produto em `assets/js/produtos.js` para `"assets/img/produto-01.jpg"`.
-3. Para trocar a logo do topo, substitua `assets/img/logo-nexo.svg` pela sua arte ou altere o caminho da tag `<img class="brand-logo-img">` em `loja.html`.
+3. Para trocar a logo do topo, substitua `assets/img/logo-nexo.png` pela sua arte ou altere o caminho da tag `<img class="brand-logo-img">` em `loja.html`.
 
 ### 5. Publicar atualizações via GitHub
 Pelo navegador (GitHub Web) ou via terminal Git:
