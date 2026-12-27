@@ -26,18 +26,9 @@ nexo/
 
 ## Como Gerenciar Manualmente
 
-### 1. Configurar o número de WhatsApp
-Abra `assets/js/produtos.js` e preencha `whatsappNumero` apenas com números (DDI + DDD + número):
 
-```js
-window.NEXO_CONFIG = {
-  whatsappNumero: "5511999999999", // Exemplo: 55 + DDD + número
-  textoPrecoZero: "Sob consulta",
-  imagemPadrao: "assets/img/placeholder-produto.svg"
-};
-```
 
-### 2. Adicionar ou remover um produto
+### 1. Adicionar ou remover um produto
 Em `assets/js/produtos.js`, edite a lista `window.NEXO_PRODUTOS`. Cada produto deve manter estes campos:
 
 ```js
@@ -56,17 +47,17 @@ Em `assets/js/produtos.js`, edite a lista `window.NEXO_PRODUTOS`. Cada produto d
 - **Para remover:** apague o bloco `{ ... }` correspondente.
 - **Importante:** nunca adicione nem exiba quantidade numérica de estoque.
 
-### 3. Alternar estado de esgotado (`esgotado`)
+### 2. Alternar estado de esgotado (`esgotado`)
 No item desejado em `assets/js/produtos.js`:
 - `esgotado: true` — exibe o selo **"Esgotado"**, desabilita a compra e bloqueia o envio pelo WhatsApp.
 - `esgotado: false` — libera o botão **"Pedir no WhatsApp"**.
 
-### 4. Trocar imagens e logo
+### 3. Trocar imagens e logo
 1. Coloque as fotos dos produtos dentro de `assets/img/` (ex.: `assets/img/produto-01.jpg`).
 2. Atualize o campo `imagem` do produto em `assets/js/produtos.js` para `"assets/img/produto-01.jpg"`.
 3. Para trocar a logo do topo, substitua `assets/img/logo-nexo.png` pela sua arte ou altere o caminho da tag `<img class="brand-logo-img">` em `loja.html`.
 
-### 5. Publicar atualizações via GitHub
+### 4. Publicar atualizações via GitHub
 Pelo navegador (GitHub Web) ou via terminal Git:
 
 ```bash
