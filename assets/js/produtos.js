@@ -75,5 +75,59 @@ window.NEXO_PRODUTOS = [
     imagem: "assets/img/lubrificante_lubrigel_250g.webp",
     esgotado: false,
     descricao: "O Lubrigel é um lubrificante íntimo neutro à base de água em bisnaga, perfeito para ambos os sexos. Desenvolvido para proporcionar uma experiência suave e confortável durante as relações íntimas, este lubrificante é seguro, eficaz e discreto."
+  },
+  {
+    id: "nexo-007",
+    nome: "Preservativo Sexfree Sabor Chocolate",
+    categoria: "Íntimos +18",
+    preco: 3.00,
+    imagem: "assets/img/preservativo_sexfree_chocolate.webp",
+    esgotado: false,
+    descricao: "Preservativo lubrificado com aroma e sabor de chocolate. Ideal para quem busca proteção confiável com uma fragrância envolvente."
+  },
+  {
+    id: "nexo-008",
+    nome: "Preservativo Sexfree Sabor Morango",
+    categoria: "Íntimos +18",
+    preco: 3.00,
+    imagem: "assets/img/preservativo_sexfree_morango.webp",
+    esgotado: false,
+    descricao: "Preservativo lubrificado com aroma e sabor de morango. Combina segurança, conforto e um toque adocicado para sair da rotina."
+  },
+  {
+    id: "nexo-009",
+    nome: "Preservativo Sexfree Sabor Uva",
+    categoria: "Íntimos +18",
+    preco: 3.00,
+    imagem: "assets/img/preservativo_sexfree_uva.webp",
+    esgotado: false,
+    descricao: "Preservativo lubrificado com aroma e sabor de uva. Oferece proteção segura e uma experiência mais leve, confortável e diferenciada."
+  },
+  {
+    id: "nexo-010",
+    nome: "Sabonete em Barra Natura Tododia Alecrim e Sálvia (5 un. de 90g)",
+    categoria: "Cuidados",
+    preco: 30.00,
+    imagem: "assets/img/sabonete_embarra_tododia_alecrim+salvia.webp",
+    esgotado: false,
+    descricao: "Caixa com 5 sabonetes 100% vegetais de fragrância herbal refrescante. Limpa delicadamente sem ressecar e deixa a pele macia com sensação de frescor no banho."
+  },
+  {
+    id: "nexo-011",
+    nome: "Sabonete em Barra Natura Tododia Amora Vermelha e Jabuticaba (5 un. de 90g)",
+    categoria: "Cuidados",
+    preco: 30.00,
+    imagem: "assets/img/sabonete_embarra_tododia_amoravermelha+jabuticaba.webp",
+    esgotado: false,
+    descricao: "Caixa com 5 sabonetes 100% vegetais de fragrância frutal vibrante. Faz espuma cremosa, limpa suavemente e mantém a pele macia, sedosa e perfumada."
+  },
+  {
+    id: "nexo-012",
+    nome: "Sabonete em Barra Natura Tododia Cereja Negra e Praliné (5 un. de 90g)",
+    categoria: "Cuidados",
+    preco: 30.00,
+    imagem: "assets/img/sabonete_embarra_tododia_cerejanegra+praline.webp",
+    esgotado: false,
+    descricao: "Caixa com 5 sabonetes 100% vegetais com fragrância adocicada intensa. Limpa de forma gentil sem ressecar, deixando a pele hidratada e com toque suave após o banho."
   }
 ];
